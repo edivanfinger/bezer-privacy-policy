@@ -1,0 +1,1 @@
+# bezer-privacy-policy
